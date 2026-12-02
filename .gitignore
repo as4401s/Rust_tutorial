@@ -1,0 +1,7 @@
+target/
+__pycache__/
+.venv/
+*.so
+*.pyd
+*.egg-info/
+.DS_Store

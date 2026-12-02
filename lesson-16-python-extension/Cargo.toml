@@ -1,0 +1,12 @@
+[package]
+name = "rust_ai_tools"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+# The module name Python will import. cdylib makes a shared library Python can load.
+name = "rust_ai_tools"
+crate-type = ["cdylib"]
+
+[dependencies]
+pyo3 = "0.30"

@@ -1,0 +1,22 @@
+# Workspace: lessons 01 to 14 and 17 share one build folder, so each compile is fast.
+# Lessons 15 (Candle) and 16 (Python extension) have their own build folders because they pull in larger libraries.
+[workspace]
+resolver = "3"
+members = [
+    "lesson-01-hello-cargo",
+    "lesson-02-variables-types",
+    "lesson-03-control-flow",
+    "lesson-04-structs-methods",
+    "lesson-05-enums-match",
+    "lesson-06-collections-iterators",
+    "lesson-07-ownership",
+    "lesson-08-traits-generics",
+    "lesson-09-errors-tests",
+    "lesson-10-speed-dot-matmul",
+    "lesson-11-linear-regression",
+    "lesson-12-tiny-mlp",
+    "lesson-13-text-tokens",
+    "lesson-14-parallel-rayon",
+    "lesson-17-capstone-inference",
+]
+exclude = ["lesson-15-candle-tensors", "lesson-16-python-extension"]
